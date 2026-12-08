@@ -1,0 +1,1 @@
+Pydantic request and response schemas live in this folder. Product schemas are provided as the initial example.

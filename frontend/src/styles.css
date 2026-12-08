@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+:root{font-family:'DM Sans',sans-serif;color:#222;background:#fbfaf8;font-synthesis:none;text-rendering:optimizeLegibility}
+*{box-sizing:border-box}
+body{margin:0;min-width:320px}
+a{color:inherit;text-decoration:none}
+.announcement{background:#1d1d1b;color:#fff;text-align:center;padding:9px 16px;font-size:10px;letter-spacing:2px}
+.navbar{height:76px;padding:0 6%;display:flex;align-items:center;justify-content:space-between;background:#fbfaf8;border-bottom:1px solid #e9e6e1;gap:24px}
+.brand{font-size:27px;font-weight:700;letter-spacing:4px}.brand span{color:#b77a55}
+.nav-links,.nav-actions{display:flex;align-items:center;gap:28px}.nav-links a{font-size:13px}.nav-links a.active,.text-link{color:#a76846}
+.nav-actions{gap:18px}.nav-actions svg{width:19px;height:19px;stroke-width:1.6}
+.hero{min-height:510px;display:grid;grid-template-columns:1fr 1fr;background:#eee9e1}
+.hero-copy{padding:90px 12% 80px 15%;align-self:center}
+.eyebrow{font-size:10px;letter-spacing:2.5px;font-weight:700;color:#9a6b50}
+h1,h2,h3,p{margin-top:0}.hero h1,.section h1{font-family:'Playfair Display',serif;font-size:clamp(48px,6vw,78px);line-height:1.02;margin:18px 0}
+.hero-copy>p:not(.eyebrow){max-width:390px;color:#666;line-height:1.8;font-size:14px}
+.button{display:inline-block;padding:15px 24px;font-size:12px;margin-top:18px}.button-dark{background:#20201e;color:white}
+.hero-art{background:linear-gradient(135deg,#c8b6a5,#e5d9cc 48%,#9f8978);display:flex;align-items:center;justify-content:center;min-height:360px}
+.hero-art span{font-family:'Playfair Display',serif;font-size:clamp(32px,5vw,65px);line-height:1.1;color:#fff;text-align:center;letter-spacing:4px;text-shadow:0 2px 20px #65564c55}
+.section{padding:76px 8%}.section-heading{display:flex;align-items:end;justify-content:space-between;margin-bottom:30px}.section-heading h2,.statement h2{font-family:'Playfair Display',serif;font-size:40px;margin:8px 0}
+.text-link{font-size:13px}.category-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.category-tile{min-height:280px;padding:24px;display:flex;flex-direction:column;justify-content:space-between;background:#e9e1d8}
+.tile-2{background:#e6d8d0}.tile-3{background:#d9ded8}
+.category-tile>span{font-size:11px;color:#7b6e64}.category-tile h3{font-family:'Playfair Display',serif;font-size:32px;margin-bottom:8px}.category-tile p{font-size:12px;color:#655f59}.category-tile b{font-size:11px;font-weight:500}
+.statement{text-align:center;padding:70px 20px;background:#f0ece6}.statement h2{font-size:clamp(32px,5vw,52px)}.statement>p:last-child{color:#777;font-size:13px}
+.products-page h1{font-size:54px}.muted{color:#777;font-size:14px}.empty-state{padding:55px 24px;text-align:center;background:#f2efea;margin-top:30px}.empty-state h2{font-family:'Playfair Display',serif}
+.product-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:30px}.product-card img,.product-placeholder{width:100%;aspect-ratio:3/4;object-fit:cover;background:#eee8e1}.product-placeholder{display:grid;place-items:center;color:#a68b78;font-family:'Playfair Display',serif;font-size:24px}.product-info{padding:12px 2px}.product-brand{font-size:10px;color:#888;margin-bottom:5px}.product-info h3{font-size:13px;font-weight:500;margin-bottom:8px}.price{font-size:13px;font-weight:700}.price del{font-weight:400;color:#999;margin-left:8px;font-size:11px}.notice{padding:14px;background:#f7e9e3;color:#8a432b;font-size:13px}
+.footer{padding:42px 8%;background:#20201e;color:#fff}.footer .brand{display:inline-block}.footer p{color:#c6c1bb;font-size:13px;margin:12px 0 28px}.footer small{font-size:10px;color:#aaa}
+@media(max-width:760px){.navbar{padding:0 5%;height:auto;min-height:70px;flex-wrap:wrap}.nav-links{order:3;width:100%;justify-content:center;padding:0 0 14px;gap:22px}.nav-actions{margin-left:auto}.hero{grid-template-columns:1fr}.hero-copy{padding:65px 9%}.hero-art{min-height:250px}.section{padding:54px 6%}.category-grid{grid-template-columns:1fr}.category-tile{min-height:220px}.section-heading{align-items:start;gap:15px;flex-direction:column}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}

@@ -1,0 +1,1 @@
+API route modules live in this folder. The products router is implemented as the first working API example. Add authentication, cart, wishlist, order, review, and admin routers as the project grows.
